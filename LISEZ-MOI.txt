@@ -1,0 +1,5 @@
+1. Décompressez ce dossier.
+2. Remplacez VOTRE-DOMAINE par votre adresse (ex. monsite.netlify.app) dans index.html, robots.txt et sitemap.xml.
+3. Déposez le dossier sur app.netlify.com/drop (ou chez votre hébergeur).
+4. Faites une commande test.
+5. Ajoutez le site dans Google Search Console et envoyez sitemap.xml.
